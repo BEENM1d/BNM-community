@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "type": "bnm-plugin-trust-store",
+  "keys": [
+    {
+      "keyId": "official.plugin.v1",
+      "publisherId": "bnm",
+      "status": "active",
+      "publicKeySpkiPem": "-----BEGIN PUBLIC KEY-----\nMFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEmh1UBqzQEoHqjRpJUvELXdnW8u3g\nhpmf3r4YGISXDs10tBqb0HJVnl8pXXDUmF0evYDEQ6bPYbDqpMS9Rr+RwQ==\n-----END PUBLIC KEY-----\n"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+package com.beenm.bnm.core
+
+const val VALUE_INPUT_TOP = "top"
+const val VALUE_INPUT_BOTTOM = "bottom"
+const val VALUE_PANEL_HALF = "half"
+const val VALUE_PANEL_FULL = "full"
+const val VALUE_COMMAND_TEXT_LANGUAGE_AUTO = "auto"
+const val VALUE_COMMAND_TEXT_LANGUAGE_ZH = "zh"
+const val VALUE_COMMAND_TEXT_LANGUAGE_EN = "en"
+const val VALUE_PASTE_REPLACE = "replace"
+const val VALUE_PASTE_APPEND = "append"
+const val VALUE_KEY_AUTH_PROVIDER_SHIZUKU = "shizuku"
+const val VALUE_KEY_AUTH_PROVIDER_AXMANAGER = "axmanager"
+const val PACKAGE_NAME_SHIZUKU = "moe.shizuku.privileged.api"
+const val PACKAGE_NAME_AXMANAGER = "frb.axeron.manager"

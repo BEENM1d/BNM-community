@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 收藏：空心爱心（未收藏）
+
+     原始路径只占 24 视口的 x 4~18 / y 7~20.3（约 0.66），所以同样给 20dp 的框，
+     爱心实际只有 13dp 出头，比旁边的实心三角图标小一大截（控制排、功能排都会）。
+     这里用 group 把「路径 + 1.8 描边」整体等比放大到刚好填满 24×24 画布：
+     含描边的外缘 x 3.1~18.9 / y 6.1~21.2 = 15.8×15.1，放大 24/15.8 = 1.519 后水平铺满，
+     垂直居中留 0.53。描边跟着一起放大，视觉粗细比例保持不变。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:scaleX="1.519"
+        android:scaleY="1.519"
+        android:translateX="-4.709"
+        android:translateY="-8.736">
+        <path
+            android:fillColor="#00000000"
+            android:pathData="M12,20.3l-1.5,-1.35C6.4,15.36 4,13.28 4,10.5 4,8.5 5.5,7 7.5,7c1.3,0 2.3,0.6 2.9,1.6 0.2,0.3 0.3,0.4 0.6,0.4 0.3,0 0.4,-0.1 0.6,-0.4C12.2,7.6 13.2,7 14.5,7 16.5,7 18,8.5 18,10.5c0,2.78 -2.4,4.86 -6.5,8.45z"
+            android:strokeWidth="1.8"
+            android:strokeColor="#FF000000"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">BNM</string>
+    <string name="accessibility_service_label">BNM 命令输入辅助</string>
+    <string name="accessibility_service_desc">用于检测输入框并辅助将命令粘贴到 Minecraft 聊天窗口。</string>
+</resources>

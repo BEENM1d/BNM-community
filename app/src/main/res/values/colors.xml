@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bnm_primary_light">#FF93C5FD</color>
+    <color name="bnm_primary">#FF3B82F6</color>
+    <color name="bnm_primary_dark">#FF1D4ED8</color>
+    <color name="bnm_secondary_light">#FFCBD5E1</color>
+    <color name="bnm_secondary">#FF64748B</color>
+    <color name="black">#FF20242A</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

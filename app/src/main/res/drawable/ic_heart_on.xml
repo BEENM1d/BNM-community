@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 收藏：实心爱心（已收藏）
+
+     跟 ic_heart_off 同一个道理：原路径只占 24 视口的 x 4~18 / y 7~20.3（0.583），
+     直接画会显得比周围图标小。这里用 group 等比放大到填满画布：
+     内容 14×13.3，放大 24/14 = 1.714 后水平铺满，垂直居中留 0.6。
+     两个状态放大后的外轮廓一致 —— 点击只切换「填充 / 描边」，爱心大小不变。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <group
+        android:scaleX="1.714"
+        android:scaleY="1.714"
+        android:translateX="-6.857"
+        android:translateY="-11.4">
+        <path
+            android:fillColor="#FF000000"
+            android:pathData="M12,20.3l-1.5,-1.35C6.4,15.36 4,13.28 4,10.5 4,8.5 5.5,7 7.5,7c1.3,0 2.3,0.6 2.9,1.6 0.2,0.3 0.3,0.4 0.6,0.4 0.3,0 0.4,-0.1 0.6,-0.4C12.2,7.6 13.2,7 14.5,7 16.5,7 18,8.5 18,10.5c0,2.78 -2.4,4.86 -6.5,8.45z" />
+    </group>
+</vector>

@@ -1,0 +1,19 @@
+name: community-checks
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Unit tests (community)
+        run: ./gradlew :app:testDebugUnitTest -PbnmEdition=community --no-daemon
+      - name: Assemble debug (community)
+        run: ./gradlew :app:assembleDebug -PbnmEdition=community --no-daemon

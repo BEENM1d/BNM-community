@@ -1,0 +1,7 @@
+{
+  "name": "默认",
+  "说明": "默认 profile：只回答“叠哪些 bundle、按什么顺序”（对标 dsh 的 $DSH_HOME/profiles/<name>）。",
+  "bundles": [
+    "app"
+  ]
+}
